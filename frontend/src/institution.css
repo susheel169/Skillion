@@ -1,0 +1,37 @@
+.institution-panel { display: grid; gap: .8rem; min-width: 0; }
+.institution-form { display: grid; gap: .8rem; min-width: 0; padding: 0; border: 0; }
+.institution-form button { justify-self: start; }
+.institution-form textarea { width: 100%; min-width: 0; border: 1px solid var(--control-line); border-radius: .55rem; padding: .7rem; font: inherit; resize: vertical; }
+.institution-version { display: block; color: var(--muted); margin-top: .3rem; }
+.institution-chart { margin: 0; min-width: 0; padding: .5rem; }
+.institution-chart figcaption { font-weight: 700; }
+.institution-chart-labels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr)); gap: .3rem 1.6rem; padding-inline-start: 1.4rem; }
+@media print {
+  .sidebar, .topbar, .no-print, .skip-link { display: none !important; }
+  .app-shell, .workspace, .main-content { display: block !important; margin: 0 !important; padding: 0 !important; }
+  .institution-panel { border: 0; box-shadow: none; padding: 0; }
+  .institution-panel .intelligence-table-scroll { overflow: visible; }
+  .institution-panel tr { break-inside: avoid; }
+  .institution-chart { break-inside: avoid; }
+}
+
+.staff-report-header { padding: clamp(16px, 2.4vw, 27px); }
+.staff-report-header > .assessment-section-header h2 { font-size: clamp(1.25rem, 2.6vw, 1.83rem); }
+.staff-metric-grid .metric-card { border-color: var(--control-line); background: var(--inset); }
+.staff-metric-grid .metric-heading { flex-wrap: wrap; }
+.report-filters { background: var(--inset); padding: .75rem; border: 1px solid var(--line); border-radius: var(--radius-control); }
+.publication-state { padding: .8rem; color: var(--info); background: var(--info-bg); border-radius: var(--radius-control); font-size: .85rem; }
+.publication-state svg { vertical-align: text-bottom; }
+.training-card-grid { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.training-card { align-content: start; gap: .6rem; }
+.training-card .primary-button { justify-self: start; }
+.training-card-date { display: flex; gap: .5rem; align-items: center; color: var(--quiet); font-size: .79rem; }
+.training-verified { background: var(--success-bg); color: var(--success); }
+.training-self_reported { background: var(--info-bg); color: var(--info); }
+.training-started { background: var(--warning-bg); color: var(--warning); }
+.filter-tabs { display: flex; gap: .45rem; align-items: center; flex-wrap: wrap; }
+.filter-tabs .assessment-choice { padding-inline: .75rem; }
+@media print {
+  .intelligence-table-scroll { max-height: none; overflow: visible; }
+  .staff-metric-grid .metric-card { border-color: var(--line); }
+}

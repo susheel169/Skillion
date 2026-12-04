@@ -1,0 +1,424 @@
+[
+  {
+    "slug": "it-services",
+    "version": 1,
+    "title": "IT Services Graduate Engineer",
+    "aliases": [
+      "graduate software engineer",
+      "software trainee",
+      "it services"
+    ],
+    "simulation_template": "it-services",
+    "rationale": "A broad graduate benchmark balances screening aptitude with programming and data foundations.",
+    "unmeasured": [
+      "Contribution in a team codebase",
+      "Git workflows and review",
+      "Client communication"
+    ],
+    "competencies": [
+      {
+        "topic": "quantitative-aptitude",
+        "weight": "0.17",
+        "target": 70,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "logical-reasoning",
+        "weight": "0.18",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "java",
+        "weight": "0.2",
+        "target": 70,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "sql",
+        "weight": "0.15",
+        "target": 70,
+        "core": true,
+        "critical": false
+      },
+      {
+        "topic": "verbal-ability",
+        "weight": "0.10",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "data-structures",
+        "weight": "0.12",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "oop",
+        "weight": "0.08",
+        "target": 65,
+        "core": false,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "slug": "software-engineer",
+    "version": 1,
+    "title": "Software Engineer",
+    "aliases": [
+      "associate software engineer",
+      "software developer",
+      "developer"
+    ],
+    "simulation_template": "product-engineering",
+    "rationale": "This benchmark emphasises problem solving and core software concepts in product engineering.",
+    "unmeasured": [
+      "Designing and delivering a product feature",
+      "Debugging production code",
+      "Code review and maintainability"
+    ],
+    "competencies": [
+      {
+        "topic": "data-structures",
+        "weight": "0.28",
+        "target": 80,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "java",
+        "weight": "0.19",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "oop",
+        "weight": "0.15",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "python",
+        "weight": "0.12",
+        "target": 70,
+        "core": true,
+        "critical": false
+      },
+      {
+        "topic": "operating-systems",
+        "weight": "0.07",
+        "target": 70,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "dbms",
+        "weight": "0.06",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "c-programming",
+        "weight": "0.05",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "logical-reasoning",
+        "weight": "0.08",
+        "target": 70,
+        "core": false,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "slug": "full-stack",
+    "version": 1,
+    "title": "Full-Stack Developer",
+    "aliases": [
+      "junior full-stack developer",
+      "full stack developer",
+      "frontend developer",
+      "web developer"
+    ],
+    "simulation_template": "full-stack",
+    "rationale": "The measured topics cover programming, database queries and network concepts used in web applications.",
+    "unmeasured": [
+      "React and browser application development",
+      "Building and securing REST APIs",
+      "UI accessibility in a live project",
+      "Cloud deployment"
+    ],
+    "competencies": [
+      {
+        "topic": "sql",
+        "weight": "0.24",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "python",
+        "weight": "0.19",
+        "target": 70,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "computer-networks",
+        "weight": "0.18",
+        "target": 70,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "oop",
+        "weight": "0.13",
+        "target": 70,
+        "core": true,
+        "critical": false
+      },
+      {
+        "topic": "dbms",
+        "weight": "0.12",
+        "target": 70,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "data-structures",
+        "weight": "0.09",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "logical-reasoning",
+        "weight": "0.05",
+        "target": 65,
+        "core": false,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "slug": "backend",
+    "version": 1,
+    "title": "Backend Developer",
+    "aliases": [
+      "junior backend developer",
+      "back-end developer",
+      "backend engineer",
+      "python developer"
+    ],
+    "simulation_template": "backend",
+    "rationale": "Prioritises querying and data modelling alongside programming and computer systems foundations.",
+    "unmeasured": [
+      "REST API implementation",
+      "Observability and incident handling",
+      "Cloud deployment"
+    ],
+    "competencies": [
+      {
+        "topic": "sql",
+        "weight": "0.24",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "dbms",
+        "weight": "0.22",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "java",
+        "weight": "0.18",
+        "target": 70,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "operating-systems",
+        "weight": "0.13",
+        "target": 70,
+        "core": true,
+        "critical": false
+      },
+      {
+        "topic": "computer-networks",
+        "weight": "0.10",
+        "target": 70,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "data-structures",
+        "weight": "0.09",
+        "target": 70,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "oop",
+        "weight": "0.04",
+        "target": 65,
+        "core": false,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "slug": "quality-assurance",
+    "version": 1,
+    "title": "Quality Assurance / Software Tester",
+    "aliases": [
+      "qa engineer",
+      "junior qa engineer",
+      "software tester",
+      "qa",
+      "quality assurance",
+      "test engineer"
+    ],
+    "simulation_template": "quality-assurance",
+    "rationale": "Focuses on reasoning through cases, querying records and interpreting observed results.",
+    "unmeasured": [
+      "Manual test design and execution",
+      "Automated browser testing in practice",
+      "Bug report quality and CI workflows"
+    ],
+    "competencies": [
+      {
+        "topic": "logical-reasoning",
+        "weight": "0.22",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "sql",
+        "weight": "0.19",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "data-interpretation",
+        "weight": "0.19",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "python",
+        "weight": "0.15",
+        "target": 70,
+        "core": true,
+        "critical": false
+      },
+      {
+        "topic": "dbms",
+        "weight": "0.10",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "verbal-ability",
+        "weight": "0.10",
+        "target": 70,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "oop",
+        "weight": "0.05",
+        "target": 65,
+        "core": false,
+        "critical": false
+      }
+    ]
+  },
+  {
+    "slug": "technical-support",
+    "version": 1,
+    "title": "Technical Support Associate",
+    "aliases": [
+      "it support",
+      "technical support",
+      "technical support engineer",
+      "support associate"
+    ],
+    "simulation_template": "technical-support",
+    "rationale": "Weights network and operating-system concepts alongside written comprehension and troubleshooting reasoning.",
+    "unmeasured": [
+      "Live troubleshooting",
+      "Spoken communication",
+      "Ticket handling and escalation"
+    ],
+    "competencies": [
+      {
+        "topic": "computer-networks",
+        "weight": "0.26",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "operating-systems",
+        "weight": "0.24",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "verbal-ability",
+        "weight": "0.18",
+        "target": 75,
+        "core": true,
+        "critical": true
+      },
+      {
+        "topic": "logical-reasoning",
+        "weight": "0.13",
+        "target": 70,
+        "core": true,
+        "critical": false
+      },
+      {
+        "topic": "dbms",
+        "weight": "0.08",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "sql",
+        "weight": "0.07",
+        "target": 65,
+        "core": false,
+        "critical": false
+      },
+      {
+        "topic": "data-interpretation",
+        "weight": "0.04",
+        "target": 65,
+        "core": false,
+        "critical": false
+      }
+    ]
+  }
+]

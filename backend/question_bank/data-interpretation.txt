@@ -1,0 +1,33 @@
+[easy]
+A help desk received 14 tickets on Monday, 19 Tuesday and 12 Wednesday. Which day had the most tickets?|Tuesday|Monday|Wednesday|Monday and Wednesday tied|Nineteen is larger than fourteen and twelve.
+A chart lists 11 Java, 15 Python and 9 SQL workshop participants, each in only one workshop. How many participants are represented?|35|24|26|45|Adding the three disjoint counts gives 35.
+A report shows 42 completed applications out of 60 started. How many started applications remain incomplete?|18|14|20|22|Subtract the completed count from the started count: 60 − 42 = 18.
+A pie chart assigns 25% of 200 survey responses to “Remote.” How many selected Remote?|50|25|75|100|One quarter of 200 responses is 50.
+Readings at 9 am, 10 am and 11 am are 16°C, 18°C and 21°C. How much did the reading rise from 9 am to 11 am?|5°C|2°C|3°C|7°C|Subtract the first reading from the last: 21 − 16 = 5°C.
+A training dashboard shows Banking 18, Retail 20, Logistics 13 and Health 17. Which entry is smallest?|Logistics|Banking|Retail|Health|Thirteen is smaller than 17, 18 and 20.
+A table lists 64 invited and 48 present. What fraction of the invited participants were present?|3/4|2/3|1/4|4/5|The fraction 48/64 simplifies to 3/4.
+A cafeteria lists tea sales of 25, 28, 25 and 31 cups over four days. Which count appears twice?|25|28|31|27|The first and third entries are both 25.
+A chart with an axis labelled “visits in thousands” shows a value of 7.5. How many visits does it represent?|7,500|750|75,000|7.5|Multiply the displayed value by 1,000 to convert to visits.
+A survey allows one choice. 33 people picked train and 27 picked bus. How many more people picked train than bus?|6|4|7|10|The difference between the two counts is 33 − 27.
+[medium]
+Production rises from 150 to 195 units. What is the percentage increase relative to the original output?|30%|23.1%|45%|25%|The increase is 45 units, and 45/150 = 0.30.
+Branch A handles 8 errors in 200 operations. Branch B handles 10 errors in 400 operations. Which statement is true?|Branch B has the lower error rate.|Branch A has the lower error rate.|The error rates are equal.|Branch B has a 5% error rate.|The rates are 4% for A and 2.5% for B, so the smaller count does not imply the smaller rate.
+Average daily sales for Thursday through Saturday are calculated from 230, 280 and 330 units. What is the mean?|280|270|285|300|The three daily counts total 840, giving 280 per day.
+A pie chart allocates 72° to apprentices. If there are 250 people in total, how many are apprentices?|50|72|25|125|The slice covers 72/360 = 1/5 of the circle, so it represents 50 people.
+Three stores sell 20, 25 and 55 items. What percentage of the total came from the third store?|55%|50%|45%|60%|The total is 100 items, of which 55 came from store three.
+The recorded waiting times are 8, 5, 23, 12, 6 and 14 minutes. What is the median?|10 minutes|8 minutes|12 minutes|11 minutes|Sorted waiting times are 5, 6, 8, 12, 14, 23. Average the two middle values 8 and 12.
+In January a plant used 120 kWh to make 60 items. In February it used 135 kWh to make 75 items. How did energy per item change?|It fell by 0.2 kWh per item.|It rose by 0.2 kWh per item.|It remained at 2 kWh per item.|It rose by 15 kWh per item.|The ratio fell from 120/60 = 2 to 135/75 = 1.8.
+A ticket table reports 24 setups and 16 repairs in week one, then 18 setups and 22 repairs in week two. What share of all tickets were repairs?|47.5%|40%|55%|42.5%|Repairs total 38, and 38 of 80 tickets is 47.5%.
+A store's average order is ₹240 over 50 orders. Another store averages ₹360 over 25 orders. What is their combined average?|₹280|₹300|₹260|₹320|Total revenue is ₹12,000 + ₹9,000 and there are 75 orders.
+A survey's positive share rises from 48% to 60%. How large is the change in percentage points?|12 percentage points|20 percentage points|25 percentage points|8 percentage points|Percentage-point change is the difference between the two displayed percentages.
+[hard]
+Program A passed 45 of 50 beginners and 12 of 20 advanced students. Program B passed 19 of 20 beginners and 42 of 60 advanced students. Which observation is correct?|B leads within both groups, but A leads overall.|A leads both groups and overall.|B leads within both groups and overall.|A and B have identical overall rates.|B has rates 95% and 70% versus A's 90% and 60%. Overall A is 57/70 and B is 61/80, so the ordering reverses.
+An index was 200 in January, fell 15% in February, then rose by 20% in March. What was the March index?|204|210|200|224|February is 200 × 0.85 = 170. March is 170 × 1.20 = 204.
+A drive sent 1,200 invitations. 30% were opened, 40% of opened invitations got a response, and 25% of responses were accepted. How many were accepted?|36|72|120|144|Take successive subsets: 1,200 × 0.30 × 0.40 × 0.25 = 36.
+In a paired survey, 80 respondents answered yes before training and 95 after. Sixty answered yes both times. What is the ratio of no-to-yes changes to yes-to-no changes?|7:4|4:7|19:16|3:2|Thirty-five moved from no to yes and 20 moved from yes to no, giving 35:20.
+Two cohorts of 40 and 60 students have mean scores 75 and 65. After adding 20 students, the mean for all 120 students is 70. What is the mean of the added students?|75|70|69|80|The original total is 6,900. The new total is 8,400, so the added group averages 1,500/20.
+An inventory chart lists unit revenue and margin for A as ₹300 and 20%, and B as ₹200 and 35%. The stores sell 20 A units and 30 B units. What is the combined profit margin as a percentage of revenue?|27.5%|25%|29%|33%|Both products contribute ₹6,000 revenue. Their profits are ₹1,200 and ₹2,100, so the combined margin is ₹3,300/₹12,000.
+A report shows 65 customers who downloaded, 35 who purchased, and 80 customers who did at least one. How many customers did both?|20|15|30|45|Adding 65 and 35 counts the overlap twice. Subtract the union count of 80.
+A histogram has frequencies 4 for 0–9, 9 for 10–19, 12 for 20–29 and 5 for 30–39. Which bin contains both middle positions for the grouped median?|20–29|10–19|30–39|0–9|There are 30 observations. Only 13 are below 20, so positions 15 and 16 both lie in 20–29.
+Morning transactions average ₹180 and evening transactions average ₹300. The aggregate mean is ₹255. What fraction of transactions occurred in the evening?|5/8|3/8|3/4|1/2|If f is the evening share, 180 + 120f = 255. Thus f = 75/120 = 5/8.
+An accuracy rate of 96% is rounded to the nearest whole percent. With 200 cases, which count is consistent under standard half-up rounding?|191 correct|190 correct|193 correct|194 correct|191/200 is 95.5%, which rounds to 96%. The other candidates yield 95%, 96.5% or 97%.

@@ -1,0 +1,33 @@
+[easy]
+What does len(["red", "green", "blue"]) return?|3|2|4|The total number of letters|len counts elements of the outer list.
+Which built-in type maps keys to values?|dict|list|tuple|set|A dictionary stores key-value associations.
+What is the value of "campus"[0]?|c|a|s|campus|String indexing starts from zero.
+What is the result of 17 // 5 in Python 3?|3|3.4|2|4|Floor division of positive integers gives the quotient rounded down.
+Which literal represents an empty set?|set()|{}|[]|()|{} is an empty dictionary. Calling set with no argument makes an empty set.
+What does list(range(2, 5)) produce?|[2, 3, 4]|[2, 3, 4, 5]|[0, 1, 2, 3, 4]|[3, 4, 5]|The start is included and the stop endpoint is excluded.
+Which function converts the string "42" to the integer 42?|int|str|repr|len|int parses a decimal integer from this string.
+Which keyword starts a function definition?|def|function|fun|func|The syntax begins with def followed by the function name and parameters.
+What is printed by print(8 + 2 * 3)?|14|30|24|16|Multiplication has higher precedence than addition, so the result is 8 + 6.
+Which list method appends one object at the end of the existing list?|append|extend|pop|index|append adds its entire argument as a single element.
+[medium]
+For s = "abcdef", what is s[1:5:2]?|bd|bdf|ace|bcde|The slice uses indices 1 and 3 and stops before index 5.
+What is the value of [n * n for n in range(5) if n % 2 == 1]?|[1, 9]|[0, 4, 16]|[1, 4, 9]|[1, 3]|Only 1 and 3 satisfy the filter, and the expression squares them.
+What happens when d["missing"] is evaluated for a dictionary d without that key?|It raises KeyError.|It returns None for every missing key.|It adds the key automatically.|It returns False.|Bracket lookup on an ordinary dict signals an absent key with KeyError.
+How can two sequences be paired position by position, stopping at the shorter one by default?|zip(a, b)|enumerate(a, b)|merge(a, b)|map(a, b)|zip yields tuples of aligned elements and stops when any input is exhausted unless strict behavior is requested.
+What is printed if x = [1, 2]; y = x; y.append(3); print(x)?|[1, 2, 3]|[1, 2]|[3]|An exception|x and y refer to the same mutable list.
+For x = [3, 1, 2], what does y = sorted(x) do?|Creates a sorted list in y and leaves x unchanged.|Sorts x and sets y to None.|Sorts x and sets y to x.|Returns only the smallest item.|sorted creates a new list. list.sort instead mutates a list in place.
+What does a Python finally block do when an exception is caught by an except block in the same try statement?|It runs after the handler.|It is skipped because the exception was caught.|It runs instead of the handler.|It runs only for SyntaxError.|finally executes on exit whether the try body succeeds or an exception is handled.
+Which allows a function to accept arbitrarily many positional arguments?|def f(*args):|def f(**args):|def f(args[]):|def f(...args):|A starred formal parameter gathers extra positional arguments into a tuple.
+What does the expression 0 or "ready" evaluate to?|The string "ready"|The integer 0|The boolean True|The boolean False|or checks its left operand for truthiness and returns the right operand if the left is falsy.
+What does enumerate(["A", "B"], start=1) yield first?| (1, "A") | (0, "A") | (1, "B") | "A" |The explicit starting index is 1, and the first element is "A".
+[hard]
+A function with def add(x, seen=[]): seen.append(x); return list(seen) is called as add(1) and then add(2). What does the second call return?|[1, 2]|[2]|[1]|None|The mutable default list was created once at function definition and is reused.
+What is the result of [x for x in map(str, [4, 5])], where strings are shown with quotes?|["4", "5"]|[4, 5]|("4", "5")|A map iterator rather than a list|The comprehension consumes map and collects the converted strings into a list.
+What is printed by print(-7 // 3, -7 % 3)?|-3 2|-2 -1|-2 1|-3 -2|Floor division gives −3 and the invariant −7 = (−3 × 3) + 2 fixes the positive remainder.
+After x = [[1], [2]] and y = x.copy(), what is y[0] after x[0].append(9)?|[1, 9]|[1]|[9]|It is None.|A shallow copy duplicates the outer list but retains the references to the same inner lists.
+What values are produced by [f() for f in [lambda: i for i in range(3)]]?|[2, 2, 2]|[0, 1, 2]|[0, 0, 0]|[1, 1, 1]|The closures refer to the same loop variable, whose value is 2 when each function is called.
+Given g = (n for n in range(3)), what does list(g) return immediately after next(g) returns 0?|[1, 2]|[0, 1, 2]|[0]|[]|The generator continues from its current position. The first item has already been consumed.
+When can a tuple be used as a dictionary key?|When every element is hashable.|Always, even if an element is a list.|Only when it is empty.|Only when its first element is a string.|The tuple hash depends on all its elements being hashable.
+What is the result of {True: "a", 1: "b"}[True]?|"b"|"a"|None|KeyError|True and 1 compare equal and have equal hashes, so the second mapping replaces the value.
+If a class implements __iter__ returning self, what method must it also implement to behave as an iterator?|__next__|__len__|__call__|__getattr__|The iteration protocol uses __next__ to produce each item or raise StopIteration.
+What does def f(x, /, *, y): return x + y require when f is called?|x is positional and y is keyword-only.|Both arguments must be keywords.|Both arguments must be positional.|y is optional and defaults to None.|The slash marks preceding parameters positional-only, and the star makes following parameters keyword-only.

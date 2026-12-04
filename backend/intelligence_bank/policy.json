@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "window_days": 90,
+  "half_life_days": 60,
+  "recent_days": 30,
+  "difficulty_weights": {"easy": "1.0", "medium": "1.25", "hard": "1.5"},
+  "moderate_questions": 10,
+  "stronger_questions": 20,
+  "minimum_topic_questions": 10,
+  "minimum_role_questions": 30,
+  "minimum_coverage": "70",
+  "significant_gap_ratio": "0.25",
+  "adaptive_minimum": 5,
+  "adaptive_lower": "0.50",
+  "adaptive_higher": "0.80",
+  "bands": [
+    {"minimum": "0", "label": "Foundation development"},
+    {"minimum": "50", "label": "Developing preparation"},
+    {"minimum": "70", "label": "Approaching benchmark"},
+    {"minimum": "85", "label": "Strong alignment with assessed benchmarks"}
+  ]
+}

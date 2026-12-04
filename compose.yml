@@ -1,0 +1,92 @@
+name: skillion
+services:
+  db:
+    profiles: ["bundled-db"]
+    image: postgres:18.7-bookworm
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: postgres
+      POSTGRES_PASSWORD_FILE: /run/secrets/skillion_admin_password
+      POSTGRES_INITDB_ARGS: "--auth-host=scram-sha-256 --auth-local=peer"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+      - ./deploy/postgres-init.sh:/docker-entrypoint-initdb.d/20-skillion.sh:ro
+    secrets: [skillion_admin_password, skillion_app_password]
+    networks: [data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "skillion_app", "-d", "skillion_db"]
+      interval: 5s
+      timeout: 3s
+      retries: 18
+      start_period: 10s
+
+  api:
+    build: ./backend
+    restart: unless-stopped
+    environment:
+      SKILLION_ENVIRONMENT: production
+      SKILLION_DB_HOST: ${SKILLION_DB_HOST:-db}
+      SKILLION_DB_PORT: ${SKILLION_DB_PORT:-5432}
+      SKILLION_DB_NAME: ${SKILLION_DB_NAME:-skillion_db}
+      SKILLION_DB_USER: ${SKILLION_DB_USER:-skillion_app}
+      SKILLION_DB_PASSWORD_FILE: /run/secrets/skillion_app_password
+      SKILLION_DB_SSLMODE: ${SKILLION_DB_SSLMODE:-disable}
+      SKILLION_ALLOWED_ORIGINS: '["https://${SKILLION_PUBLIC_HOST:?Set SKILLION_PUBLIC_HOST in the deployment env file}"]'
+      SKILLION_COOKIE_SECURE: "true"
+      SKILLION_SESSION_MINUTES: ${SKILLION_SESSION_MINUTES:-480}
+      SKILLION_PASSWORD_WORKERS: ${SKILLION_PASSWORD_WORKERS:-4}
+      FORWARDED_ALLOW_IPS: 172.28.71.2
+    secrets: [skillion_app_password]
+    networks: [edge, data]
+    security_opt: ["no-new-privileges:true"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/v1/health/ready', timeout=3).close()"
+      interval: 10s
+      timeout: 5s
+      start_period: 12s
+      retries: 5
+
+  gateway:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    restart: unless-stopped
+    environment:
+      SKILLION_PUBLIC_HOST: ${SKILLION_PUBLIC_HOST:?Set SKILLION_PUBLIC_HOST in the deployment env file}
+      SKILLION_ACME_EMAIL: ${SKILLION_ACME_EMAIL:?Set a contact address for certificate notices}
+    depends_on:
+      api:
+        condition: service_healthy
+    ports: ["80:80", "443:443"]
+    volumes:
+      - caddy_data:/data
+      - caddy_config:/config
+    networks:
+      edge:
+        ipv4_address: 172.28.71.2
+
+volumes:
+  postgres_data:
+  caddy_data:
+  caddy_config:
+
+networks:
+  data:
+    internal: true
+  edge:
+    ipam:
+      config:
+        - subnet: 172.28.71.0/24
+
+secrets:
+  skillion_admin_password:
+    file: ./ops-secrets/postgres-admin
+  skillion_app_password:
+    file: ./ops-secrets/skillion-app

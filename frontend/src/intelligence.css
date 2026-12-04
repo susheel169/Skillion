@@ -1,0 +1,357 @@
+.intelligence-stack,
+.intelligence-method,
+.intelligence-recommendations,
+.intelligence-calendar,
+.intelligence-alignment {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.intelligence-method,
+.intelligence-alignment {
+  gap: .6rem;
+}
+
+.intelligence-index {
+  color: var(--accent);
+}
+
+.intelligence-index strong {
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  line-height: 1;
+  letter-spacing: -.06em;
+}
+
+.intelligence-index p,
+.intelligence-summary .intelligence-no-index,
+.intelligence-coverage {
+  margin: .6rem 0;
+}
+
+.intelligence-no-index {
+  font-size: 1.12rem;
+}
+
+.intelligence-coverage progress {
+  display: block;
+  width: 100%;
+  height: .65rem;
+  accent-color: var(--accent);
+  margin: .45rem 0;
+}
+
+.intelligence-coverage p,
+.intelligence-evidence-list,
+.intelligence-chart-caption {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.intelligence-evidence-list {
+  padding-inline-start: 1.35rem;
+  margin-block: .55rem;
+  overflow-wrap: anywhere;
+}
+
+.intelligence-evidence-list li + li {
+  margin-block-start: .35rem;
+}
+
+.intelligence-toolbar,
+.intelligence-links,
+.intelligence-action,
+.intelligence-topic-header,
+.competency-figure figcaption,
+.intelligence-task-actions,
+.intelligence-task-actions form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .65rem 1rem;
+}
+
+.intelligence-toolbar .assessment-field {
+  flex: 0 1 auto;
+  min-width: min(10rem, 100%);
+}
+
+.intelligence-toolbar .assessment-field:has(select) select,
+.intelligence-compare .assessment-field select {
+  width: 100%;
+}
+
+.intelligence-topic-header,
+.competency-figure figcaption {
+  justify-content: space-between;
+}
+
+.intelligence-action {
+  margin-block: .5rem .2rem;
+}
+
+.intelligence-chip {
+  display: inline-block;
+  max-width: 100%;
+  padding: .26rem .55rem;
+  border-radius: .45rem;
+  background: var(--accent-bg);
+  color: var(--accent);
+  font-size: .78rem;
+  font-weight: 680;
+  overflow-wrap: anywhere;
+}
+
+.intelligence-chip.benchmark_met {
+  background: var(--success-bg);
+  color: var(--success);
+}
+
+.intelligence-chip.significant_improvement {
+  background: var(--warning-bg);
+  color: var(--warning);
+}
+
+.intelligence-chip.not_assessed,
+.intelligence-chip.insufficient {
+  background: var(--raised);
+  color: var(--muted);
+}
+
+.intelligence-details {
+  padding-block: .65rem;
+}
+
+.intelligence-details summary {
+  color: var(--accent);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.intelligence-details[open] summary {
+  margin-block-end: .65rem;
+}
+
+.intelligence-table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.intelligence-table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: .86rem;
+}
+
+.intelligence-table th,
+.intelligence-table td {
+  padding: .65rem;
+  border-block-end: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.intelligence-table thead {
+  background: var(--raised);
+}
+
+.intelligence-compare,
+.intelligence-role-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-block-start: .85rem;
+}
+
+.intelligence-compare-slot {
+  min-width: 0;
+  padding: .9rem;
+  background: var(--raised);
+  border-radius: .75rem;
+}
+
+.intelligence-compare-slot .intelligence-alignment {
+  margin-top: .85rem;
+}
+
+.intelligence-alignment p,
+.intelligence-task p {
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.intelligence-subheading {
+  font-size: 1.15rem;
+  margin: .4rem 0 .65rem;
+}
+
+.intelligence-topic {
+  border-block-start: 1px solid var(--line);
+  padding: .95rem 0 .35rem;
+  min-width: 0;
+}
+
+.intelligence-topic-header h3,
+.intelligence-topic-header h4 {
+  margin: 0;
+}
+
+.competency-figure {
+  margin: .75rem 0;
+}
+
+.competency-figure figcaption {
+  font-size: .86rem;
+}
+
+.competency-track {
+  position: relative;
+  height: .6rem;
+  background: var(--raised);
+  border-radius: 2rem;
+  margin-top: .35rem;
+}
+
+.competency-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--accent);
+}
+
+.competency-target {
+  position: absolute;
+  top: -.15rem;
+  width: .15rem;
+  height: .9rem;
+  background: var(--success);
+  translate: -50%;
+}
+
+.intelligence-recommendations {
+  padding-inline-start: 1.45rem;
+  margin-block-start: .8rem;
+}
+
+.intelligence-recommendations li {
+  border-bottom: 1px solid var(--line);
+  padding-block-end: .7rem;
+}
+
+.intelligence-recommendations p,
+.intelligence-task p {
+  margin-block: .4rem;
+}
+
+.intelligence-plan-fields,
+.intelligence-weekdays {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  margin: .85rem 0;
+}
+
+.intelligence-weekdays legend {
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.intelligence-weekdays div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin-top: .4rem;
+}
+
+.intelligence-weekdays label {
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  display: flex;
+  align-items: center;
+  gap: .25rem;
+  line-height: 1.35;
+  padding: .45rem .6rem;
+}
+
+.intelligence-weekdays input {
+  accent-color: var(--accent);
+}
+
+.intelligence-generate {
+  margin-block-start: .8rem;
+}
+
+.intelligence-day {
+  border-top: 1px solid var(--line);
+  padding-top: .75rem;
+}
+
+.intelligence-task {
+  padding: .8rem;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  border-radius: .7rem;
+  margin-block: .55rem;
+}
+
+.intelligence-task p svg {
+  vertical-align: text-bottom;
+}
+
+.intelligence-task-actions {
+  margin-block-start: .65rem;
+  align-items: end;
+}
+
+.intelligence-task-actions form {
+  align-items: end;
+}
+
+.intelligence-chart {
+  width: 100%;
+  min-width: 0;
+  height: 12.5rem;
+}
+
+.readiness-trend-row {
+  margin-block: 1.25rem;
+}
+
+.intelligence-dashboard-cards {
+  margin-block: 1.25rem;
+}
+
+.intelligence-dashboard-cards .panel {
+  min-width: 0;
+}
+
+.intelligence-dashboard-cards p {
+  margin: .6rem 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 730px) {
+  .intelligence-compare,
+  .intelligence-role-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.intelligence-summary { background: radial-gradient(ellipse at 100% 0%, var(--accent-bg), transparent 68%), var(--panel); }
+.intelligence-topics .assessment-section-header { align-items: end; }
+.intelligence-topic h3 { font-size: 1.14rem; }
+.competency-track { height: .68rem; }
+.competency-target { width: .2rem; background: var(--chart-secondary); }
+.competency-fill { background: var(--chart-primary); }
+.competency-figure figcaption strong { color: var(--ink); }
+.intelligence-compare-slot { border: 1px solid var(--line); background: var(--inset); }
+.intelligence-role-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); }
+.role-card-heading { display: flex; gap: .65rem; align-items: center; }
+.role-card-heading h3 { font-size: 1.15rem; }
+.role-score { color: var(--accent); font: 600 1.05rem/1.25 var(--display); }
+.role-coverage progress { height: 6px; }
+.planner-progress { display: grid; gap: .35rem; color: var(--muted); font-size: .8rem; padding: .75rem; background: var(--inset); border-radius: var(--radius-control); }
+.planner-progress > div { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .4rem; }
+.planner-progress strong { color: var(--ink); }
+.planner-progress progress { height: 8px; }
+.intelligence-day { padding-inline-start: .8rem; border-inline-start: 2px solid var(--line); }
+.intelligence-day h3 { color: var(--muted); font: 660 .84rem/1.25 var(--font); }
+.intelligence-task { background: var(--inset); border-radius: var(--radius-control); }

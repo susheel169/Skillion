@@ -1,0 +1,592 @@
+[
+  {
+    "slug": "it-services",
+    "title": "IT Services Graduate Recruitment",
+    "role": "Graduate Software Engineer",
+    "description": "A general graduate drive with an aptitude screen, a breadth-focused technical test and a written interview about project and team work.",
+    "difficulty": "medium",
+    "technical_topics": [
+      "java",
+      "python",
+      "c-programming",
+      "sql",
+      "oop"
+    ],
+    "rounds": [
+      {
+        "kind": "aptitude",
+        "title": "Aptitude screening",
+        "count": 10,
+        "minutes": 12,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "quantitative-aptitude",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "logical-reasoning",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "verbal-ability",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "data-interpretation",
+            "difficulty": "easy",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "kind": "technical",
+        "title": "Technical screening",
+        "count": 10,
+        "minutes": 15,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "java",
+            "difficulty": "easy",
+            "count": 3
+          },
+          {
+            "topic": "python",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "c-programming",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "sql",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "oop",
+            "difficulty": "medium",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "kind": "interview",
+        "title": "Written interview practice",
+        "count": 4,
+        "minutes": 18,
+        "cutoff": null,
+        "criteria": "Submit written responses and compare them against the rubric. Response coverage is automated, rubric ratings are self-reported, and a person must evaluate answer quality.",
+        "interview_categories": [
+          "technical",
+          "programming",
+          "behavioral",
+          "communication"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "product-engineering",
+    "title": "Product-Based Software Engineering",
+    "role": "Associate Software Engineer",
+    "description": "An engineering simulation that emphasises problem decomposition, complexity and reasoning about software behaviour.",
+    "difficulty": "hard",
+    "technical_topics": [
+      "data-structures",
+      "java",
+      "python",
+      "operating-systems",
+      "oop"
+    ],
+    "rounds": [
+      {
+        "kind": "aptitude",
+        "title": "Aptitude screening",
+        "count": 10,
+        "minutes": 10,
+        "cutoff": 70,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "quantitative-aptitude",
+            "difficulty": "hard",
+            "count": 4
+          },
+          {
+            "topic": "logical-reasoning",
+            "difficulty": "hard",
+            "count": 3
+          },
+          {
+            "topic": "verbal-ability",
+            "difficulty": "medium",
+            "count": 1
+          },
+          {
+            "topic": "data-interpretation",
+            "difficulty": "medium",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "kind": "technical",
+        "title": "Technical screening",
+        "count": 20,
+        "minutes": 24,
+        "cutoff": 70,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "data-structures",
+            "difficulty": "hard",
+            "count": 7
+          },
+          {
+            "topic": "data-structures",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "java",
+            "difficulty": "hard",
+            "count": 3
+          },
+          {
+            "topic": "python",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "operating-systems",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "oop",
+            "difficulty": "medium",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "kind": "interview",
+        "title": "Written interview practice",
+        "count": 4,
+        "minutes": 22,
+        "cutoff": null,
+        "criteria": "Submit written responses and compare them against the rubric. Response coverage is automated, rubric ratings are self-reported, and a person must evaluate answer quality.",
+        "interview_categories": [
+          "technical",
+          "programming",
+          "project",
+          "hr"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "full-stack",
+    "title": "Full-Stack Developer",
+    "role": "Junior Full-Stack Developer",
+    "description": "A practice drive that samples frontend-to-backend reasoning, data handling and feature delivery.",
+    "difficulty": "medium",
+    "technical_topics": [
+      "sql",
+      "python",
+      "oop",
+      "computer-networks",
+      "data-structures"
+    ],
+    "rounds": [
+      {
+        "kind": "aptitude",
+        "title": "Aptitude screening",
+        "count": 10,
+        "minutes": 12,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "quantitative-aptitude",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "logical-reasoning",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "verbal-ability",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "data-interpretation",
+            "difficulty": "medium",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "kind": "technical",
+        "title": "Technical screening",
+        "count": 20,
+        "minutes": 22,
+        "cutoff": 65,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "sql",
+            "difficulty": "medium",
+            "count": 4
+          },
+          {
+            "topic": "sql",
+            "difficulty": "hard",
+            "count": 2
+          },
+          {
+            "topic": "python",
+            "difficulty": "medium",
+            "count": 4
+          },
+          {
+            "topic": "oop",
+            "difficulty": "medium",
+            "count": 4
+          },
+          {
+            "topic": "computer-networks",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "data-structures",
+            "difficulty": "easy",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "kind": "interview",
+        "title": "Written interview practice",
+        "count": 4,
+        "minutes": 20,
+        "cutoff": null,
+        "criteria": "Submit written responses and compare them against the rubric. Response coverage is automated, rubric ratings are self-reported, and a person must evaluate answer quality.",
+        "interview_categories": [
+          "technical",
+          "programming",
+          "communication",
+          "situational"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "backend",
+    "title": "Backend Developer",
+    "role": "Junior Backend Developer",
+    "description": "A backend screening exercise focused on persistence, concurrency, networks and service fundamentals.",
+    "difficulty": "hard",
+    "technical_topics": [
+      "dbms",
+      "sql",
+      "java",
+      "operating-systems",
+      "computer-networks",
+      "data-structures"
+    ],
+    "rounds": [
+      {
+        "kind": "aptitude",
+        "title": "Aptitude screening",
+        "count": 10,
+        "minutes": 12,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "quantitative-aptitude",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "logical-reasoning",
+            "difficulty": "hard",
+            "count": 2
+          },
+          {
+            "topic": "verbal-ability",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "data-interpretation",
+            "difficulty": "medium",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "kind": "technical",
+        "title": "Technical screening",
+        "count": 20,
+        "minutes": 25,
+        "cutoff": 70,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "dbms",
+            "difficulty": "hard",
+            "count": 4
+          },
+          {
+            "topic": "sql",
+            "difficulty": "medium",
+            "count": 4
+          },
+          {
+            "topic": "java",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "operating-systems",
+            "difficulty": "hard",
+            "count": 3
+          },
+          {
+            "topic": "computer-networks",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "data-structures",
+            "difficulty": "medium",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "kind": "interview",
+        "title": "Written interview practice",
+        "count": 4,
+        "minutes": 20,
+        "cutoff": null,
+        "criteria": "Submit written responses and compare them against the rubric. Response coverage is automated, rubric ratings are self-reported, and a person must evaluate answer quality.",
+        "interview_categories": [
+          "technical",
+          "programming",
+          "hr",
+          "behavioral"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "quality-assurance",
+    "title": "Quality Assurance and Software Testing",
+    "role": "Junior QA Engineer",
+    "description": "A test-engineering simulation focused on interpreting evidence, validating data and communicating reproducible findings.",
+    "difficulty": "medium",
+    "technical_topics": [
+      "sql",
+      "python",
+      "dbms",
+      "computer-networks",
+      "oop"
+    ],
+    "rounds": [
+      {
+        "kind": "aptitude",
+        "title": "Aptitude screening",
+        "count": 10,
+        "minutes": 14,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "quantitative-aptitude",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "logical-reasoning",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "verbal-ability",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "data-interpretation",
+            "difficulty": "medium",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "kind": "technical",
+        "title": "Technical screening",
+        "count": 10,
+        "minutes": 16,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "sql",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "sql",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "python",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "dbms",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "computer-networks",
+            "difficulty": "medium",
+            "count": 1
+          },
+          {
+            "topic": "oop",
+            "difficulty": "easy",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "kind": "interview",
+        "title": "Written interview practice",
+        "count": 4,
+        "minutes": 20,
+        "cutoff": null,
+        "criteria": "Submit written responses and compare them against the rubric. Response coverage is automated, rubric ratings are self-reported, and a person must evaluate answer quality.",
+        "interview_categories": [
+          "technical",
+          "programming",
+          "situational",
+          "project"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "technical-support",
+    "title": "Technical Support Associate",
+    "role": "Technical Support Associate",
+    "description": "A support-oriented screening exercise that emphasises networking, operating systems and practical communication.",
+    "difficulty": "easy",
+    "technical_topics": [
+      "computer-networks",
+      "operating-systems",
+      "dbms",
+      "sql"
+    ],
+    "rounds": [
+      {
+        "kind": "aptitude",
+        "title": "Aptitude screening",
+        "count": 10,
+        "minutes": 14,
+        "cutoff": 50,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "quantitative-aptitude",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "logical-reasoning",
+            "difficulty": "easy",
+            "count": 2
+          },
+          {
+            "topic": "verbal-ability",
+            "difficulty": "medium",
+            "count": 4
+          },
+          {
+            "topic": "data-interpretation",
+            "difficulty": "easy",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "kind": "technical",
+        "title": "Technical screening",
+        "count": 10,
+        "minutes": 16,
+        "cutoff": 60,
+        "criteria": "One point per correct answer. The simulated cutoff uses all questions. Unanswered items earn zero and there is no negative marking.",
+        "allocations": [
+          {
+            "topic": "computer-networks",
+            "difficulty": "easy",
+            "count": 3
+          },
+          {
+            "topic": "computer-networks",
+            "difficulty": "medium",
+            "count": 2
+          },
+          {
+            "topic": "operating-systems",
+            "difficulty": "medium",
+            "count": 3
+          },
+          {
+            "topic": "dbms",
+            "difficulty": "easy",
+            "count": 1
+          },
+          {
+            "topic": "sql",
+            "difficulty": "easy",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "kind": "interview",
+        "title": "Written interview practice",
+        "count": 4,
+        "minutes": 18,
+        "cutoff": null,
+        "criteria": "Submit written responses and compare them against the rubric. Response coverage is automated, rubric ratings are self-reported, and a person must evaluate answer quality.",
+        "interview_categories": [
+          "technical",
+          "programming",
+          "behavioral",
+          "communication"
+        ]
+      }
+    ]
+  }
+]

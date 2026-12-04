@@ -1,0 +1,33 @@
+[easy]
+A lab stocks 450 cables. If 18% are USB-C, how many USB-C cables are in stock?|81|72|90|99|Multiplying 450 by 18/100 gives 81.
+A shirt marked ₹800 gets a 15% reduction. What is the selling price?|₹680|₹665|₹685|₹720|The discount is ₹120, which is subtracted from ₹800.
+A class splits 72 notebooks in the ratio 5:4 between two groups. How many go to the larger group?|40|32|36|45|There are nine parts of eight notebooks each, so the larger group gets five parts.
+What is the greatest common divisor of 42 and 66?|6|3|7|14|42 = 6 × 7 and 66 = 6 × 11, with no common factor in 7 and 11.
+A student solves 48 problems in 40 minutes at a constant rate. How many are solved in 15 minutes?|18|12|20|24|The rate is 48/40 = 1.2 problems per minute, so 15 minutes gives 18.
+Find the simple interest on ₹2,500 for two years at 6% per year.|₹300|₹150|₹318|₹2,800|Simple interest is principal × rate × years = 2,500 × 0.06 × 2.
+What is the mean of 9, 12, 16, and 23?|15|14|16|17|The sum is 60 and there are four values.
+If 3x − 7 = 20, what is x?|9|7|11|13|Add 7 to both sides and divide 27 by 3.
+How many minutes are in 2.35 hours?|141|135|155|120|Multiplying 2.35 by 60 gives 141 minutes.
+Two reminder lights blink every 14 and 21 seconds. They blink together now. When is the next shared blink?|42 seconds|28 seconds|35 seconds|294 seconds|42 is the smallest positive number divisible by both 14 and 21.
+[medium]
+A 12-litre solution is 25% salt. How much water should be added to make it 15% salt?|8 litres|5 litres|12 litres|20 litres|The salt stays at 3 litres. A 15% solution with 3 litres of salt has 20 litres total.
+An item receives successive discounts of 20% and 15%. What single discount gives the same price?|32%|35%|30%|17%|The retained fraction is 0.80 × 0.85 = 0.68, so the discount is 32%.
+A cyclist travels 18 km each way, outward at 12 km/h and back at 18 km/h. What is the average speed?|14.4 km/h|15 km/h|16 km/h|13.5 km/h|Total distance is 36 km and total time is 1.5 + 1 = 2.5 hours.
+An item sells at 20% profit for ₹960. Its cost is then reduced by ₹50 with the selling price fixed. What is the new profit percentage?|28%|21%|24%|32%|The original cost was ₹800. The new cost is ₹750 and ₹210 profit is 28% of ₹750.
+How many three-letter codes use distinct letters chosen from A, B, C, D, E if the code must begin with A or E?|24|12|30|36|There are two choices for the first letter, four for the second and three for the third.
+What is the balance after two years if ₹4,000 earns 5% compounded annually?|₹4,410|₹4,400|₹4,450|₹4,200|The balance is ₹4,000 × 1.05² = ₹4,410.
+A bag holds 6 green, 5 blue and 4 red cards. What is the probability of drawing a card that is neither green nor red?|1/3|2/5|3/5|4/15|Only the five blue cards qualify out of 15 total.
+What remainder does 7⁴ leave when divided by 5?|1|2|3|4|7 is congruent to 2 modulo 5. Then 2⁴ = 16, leaving remainder 1.
+The mean of five distinct scores is 42. Removing the smallest score leaves a mean of 46. What was removed?|26|28|32|38|The original sum was 210 and the four remaining scores total 184.
+A plan uses a 1:250 scale. What actual area does a 4 cm by 6 cm rectangle represent?|150 m²|24 m²|60 m²|600 m²|The real sides are 1,000 cm and 1,500 cm, or 10 m and 15 m.
+[hard]
+A 40-litre container is full of juice. After 10 litres are removed and replaced with water, the same operation is repeated. How much juice remains?|22.5 litres|20 litres|25 litres|30 litres|Each replacement leaves 3/4 of the juice from that stage. The remainder is 40 × (3/4)².
+A can finish a task in 12 days, B in 18. They work together for six days, then only B continues. How many additional days does B need?|3|2|4|6|Together they finish 6 × (1/12 + 1/18) = 5/6. B takes 18 × 1/6 = 3 days for the rest.
+A crate has five good bulbs and three faulty bulbs. Three are sampled without replacement. What is the probability of exactly one faulty bulb?|15/28|3/8|5/14|1/2|There are C(3,1) × C(5,2) = 30 valid samples out of C(8,3) = 56.
+Find the smallest positive integer with remainders 2, 3 and 2 upon division by 3, 5 and 7, respectively.|23|17|38|44|The first and third conditions give n = 2 + 21k. The smallest k giving remainder 3 modulo 5 is 1.
+Two savings plans both start at ₹8,000. One earns 10% simple interest annually and the other compounds annually at 10%. How much more does the latter earn over three years?|₹248|₹240|₹264|₹800|The compound multiplier is 1.331 and the simple multiplier is 1.30, a difference of 0.031 × ₹8,000.
+A shop must keep its final price at ₹1,080, including an 8% tax after a 20% discount. What should its marked pre-tax price be?|₹1,250|₹1,200|₹1,296|₹1,350|The pre-tax price after discount is ₹1,000. This equals 80% of the marked price.
+A right triangle has legs 9 cm and 12 cm. What is the radius of its inscribed circle?|3 cm|2 cm|4 cm|6 cm|The hypotenuse is 15 cm. Its area 54 cm² divided by semiperimeter 18 cm gives 3 cm.
+An arithmetic sequence has fourth term 19 and ninth term 39. What is the sum of the first 12 terms?|348|336|360|384|The common difference is 4 and the first term is 7. The twelfth term is 51, giving 12 × (7 + 51)/2.
+Train A of length 150 m travels at 54 km/h. Train B of length 210 m travels at 36 km/h in the opposite direction. How long do they take to pass completely?|14.4 seconds|12 seconds|24 seconds|36 seconds|Relative speed is 15 + 10 = 25 m/s. The trains cover their combined length of 360 m at that speed.
+A game pays ₹60 on a roll of 6, ₹12 on a roll of 4 or 5, and ₹0 otherwise on a fair die. What is its expected gross payout?|₹14|₹12|₹16|₹18|The expected payout is (60 + 12 + 12)/6 = ₹14.

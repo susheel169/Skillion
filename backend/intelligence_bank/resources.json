@@ -1,0 +1,74 @@
+{
+  "quantitative-aptitude": {
+    "summary": "Convert quantities to the same unit, identify the base of a percentage, and write the relationship before substituting values.",
+    "exercise": "Work two ratio or rate examples on paper and check the result with an inverse calculation."
+  },
+  "logical-reasoning": {
+    "summary": "Translate quantifiers and implications into explicit conditions. One counterexample can disprove a claim that something always follows.",
+    "exercise": "Draw a table of the possible cases and eliminate each case with the exact rule it violates."
+  },
+  "verbal-ability": {
+    "summary": "Identify the subject and main verb, then use tone, tense and context to choose a precise sentence or interpretation.",
+    "exercise": "Correct two sentences and name the grammar rule used for each correction.",
+    "title": "Purdue OWL · Subject/verb agreement",
+    "url": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html"
+  },
+  "data-interpretation": {
+    "summary": "Check units, time periods and denominators before comparing totals or rates from a table.",
+    "exercise": "Calculate two percentage changes from a small table and state the base of each.",
+    "prerequisites": ["quantitative-aptitude"]
+  },
+  "java": {
+    "summary": "Trace types, expressions, loop state and method dispatch. Explain when Java checks the declared type and when it uses the runtime object.",
+    "exercise": "Predict the output of two short Java snippets by recording variable values after each line.",
+    "title": "Dev.java · Java tutorials",
+    "url": "https://dev.java/learn/"
+  },
+  "python": {
+    "summary": "Trace list and dictionary updates explicitly. Distinguish the effect of mutating an object from reassigning a name.",
+    "exercise": "Draw references for a list alias and a shallow copy, then predict the effect of an append.",
+    "title": "Python documentation · Tutorial",
+    "url": "https://docs.python.org/3/tutorial/"
+  },
+  "c-programming": {
+    "summary": "Keep track of object lifetimes, array bounds and pointer types. Treat undefined behavior as having no portable output.",
+    "exercise": "Trace a small loop and identify which array accesses are in bounds.",
+    "title": "Harvard CS50x · Course materials",
+    "url": "https://cs50.harvard.edu/x/"
+  },
+  "data-structures": {
+    "summary": "Match the structure to the operations: stacks return the latest item, queues the earliest, and hash maps trade ordering for average-case lookup.",
+    "exercise": "Trace push, pop and search operations, then state their time costs and assumptions.",
+    "prerequisites": ["logical-reasoning"]
+  },
+  "sql": {
+    "summary": "Reason about rows before aggregating. Compare inner and outer joins and check where a filter may remove unmatched rows.",
+    "exercise": "Use two small tables to predict an inner join and a left join, then check the outputs locally.",
+    "title": "PostgreSQL tutorial · Joins between tables",
+    "url": "https://www.postgresql.org/docs/18/tutorial-join.html",
+    "prerequisites": ["dbms"]
+  },
+  "dbms": {
+    "summary": "Separate keys, constraints, transaction properties and performance tools. A unique constraint expresses a rule about stored rows.",
+    "exercise": "Identify the primary key, foreign key and one atomic update in a small order database.",
+    "title": "PostgreSQL · SQL tutorial",
+    "url": "https://www.postgresql.org/docs/18/tutorial.html"
+  },
+  "operating-systems": {
+    "summary": "Separate process state, scheduling, memory translation and synchronization. Identify which resource a process is waiting for.",
+    "exercise": "Sketch runnable and blocked states for two processes and explain one context switch.",
+    "title": "University of Wisconsin–Madison · Operating Systems: Three Easy Pieces",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/"
+  },
+  "computer-networks": {
+    "summary": "Separate link, network, transport and application responsibilities. Follow a packet from address lookup to the application request.",
+    "exercise": "Sketch an ordinary client request and name the role of DNS, IP and TCP in that example."
+  },
+  "oop": {
+    "summary": "Use abstraction to define contracts and encapsulation to protect state. Compare composition with inheritance before choosing an implementation.",
+    "exercise": "Sketch two classes, define their public behavior and explain which responsibility belongs to each.",
+    "title": "Dev.java · Java and object-oriented programming tutorials",
+    "url": "https://dev.java/learn/",
+    "prerequisites": ["java"]
+  }
+}

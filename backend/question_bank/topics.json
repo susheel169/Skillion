@@ -1,0 +1,19 @@
+{
+  "aptitude": {
+    "quantitative-aptitude": "Quantitative aptitude",
+    "logical-reasoning": "Logical reasoning",
+    "verbal-ability": "Verbal ability",
+    "data-interpretation": "Data interpretation"
+  },
+  "technical": {
+    "java": "Java",
+    "python": "Python",
+    "c-programming": "C programming",
+    "data-structures": "Data structures and algorithms",
+    "sql": "SQL",
+    "dbms": "Database management systems",
+    "operating-systems": "Operating systems",
+    "computer-networks": "Computer networks",
+    "oop": "Object-oriented programming"
+  }
+}

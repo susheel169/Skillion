@@ -1,0 +1,15 @@
+**
+!requirements.txt
+!alembic.ini
+!app/
+!app/**
+!migrations/
+!migrations/**
+!question_bank/
+!question_bank/**
+!recruitment_bank/
+!recruitment_bank/**
+!intelligence_bank/
+!intelligence_bank/**
+**/__pycache__/
+**/*.pyc

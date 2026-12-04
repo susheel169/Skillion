@@ -1,0 +1,11 @@
+services:
+  api:
+    environment:
+      SKILLION_DB_SSLMODE: verify-full
+      SKILLION_DB_SSLROOTCERT: /run/secrets/skillion_db_ca
+    secrets:
+      - skillion_db_ca
+
+secrets:
+  skillion_db_ca:
+    file: ./ops-secrets/postgres-ca.crt
