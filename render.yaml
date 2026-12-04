@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: skillion
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health/ready
+    autoDeployTrigger: "off"
+    envVars:
+      - key: SKILLION_ENVIRONMENT
+        value: production
+      - key: SKILLION_COOKIE_SECURE
+        value: "true"
+      - key: SKILLION_PASSWORD_WORKERS
+        value: "1"
+      - key: SKILLION_DB_HOST
+        sync: false
+      - key: SKILLION_DB_PORT
+        value: "5432"
+      - key: SKILLION_DB_NAME
+        value: skillion_db
+      - key: SKILLION_DB_USER
+        value: skillion_app
+      - key: SKILLION_DB_PASSWORD
+        sync: false
+      - key: SKILLION_DB_SSLMODE
+        value: verify-full
+      - key: SKILLION_DB_SSLROOTCERT
+        value: /etc/ssl/certs/ca-certificates.crt
+      - key: PGCHANNELBINDING
+        value: require
