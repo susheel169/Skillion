@@ -1,6 +1,13 @@
 # Skillion
+## 🚀 Live Demo
 
-**Placement Readiness Intelligence Platform** · Final-year B.Tech CSE project · Phase 7
+[![Launch Skillion](https://img.shields.io/badge/Live_Demo-Launch_Skillion-brightgreen?style=for-the-badge)](https://skillion-rdtv.onrender.com)
+
+**Live application:** https://skillion-rdtv.onrender.com
+
+> Note: The application is hosted on Render's free tier.
+> The initial load may take longer due to server cold starts.
+**Placement Readiness Intelligence Platform** · B.Tech CSE project · 
 
 Skillion connects objective assessments, recruitment simulations and role-specific evidence to preparation guidance. Students can plan their study and review progress. Authorized faculty and placement officers use privacy-controlled cohort analytics to plan training.
 
